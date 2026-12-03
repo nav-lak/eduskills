@@ -1,0 +1,26 @@
+{
+  "input_rows": 1500,
+  "duplicate_orders_removed": 0,
+  "rows_missing_required_fields_removed": 0,
+  "numeric_values_imputed": 0,
+  "output_rows": 1500,
+  "unique_customers": 300,
+  "unique_products": 40,
+  "product_categories": [
+    "Beauty & Personal Care",
+    "Electronics",
+    "Fashion",
+    "Home & Kitchen",
+    "Sports & Outdoors"
+  ],
+  "delivered_net_revenue_inr": 23074628.2,
+  "net_profit_inr": 6889207.63,
+  "customer_segments": {
+    "At-Risk": 56,
+    "Champions": 45,
+    "Hibernating": 42,
+    "Loyal Customers": 87,
+    "Potential Loyalists": 70
+  },
+  "database": "data\\ecommerce_analytics.db"
+}

@@ -1,0 +1,41 @@
+﻿product_id,product_name,category,unit_price_inr,unit_cost_inr,product_margin_pct
+PROD0001,Smartphone,Electronics,16599.0,11337.17,31.7
+PROD0002,Wireless Earbuds,Electronics,7499.0,4908.27,34.55
+PROD0003,Smartwatch,Electronics,28599.0,14011.92,51.01
+PROD0004,Bluetooth Speaker,Electronics,18599.0,11528.99,38.01
+PROD0005,Laptop Stand,Electronics,8599.0,5455.64,36.55
+PROD0006,Power Bank,Electronics,6999.0,4250.62,39.27
+PROD0007,Keyboard,Electronics,25599.0,14983.25,41.47
+PROD0008,Monitor,Electronics,4299.0,3261.45,24.13
+PROD0009,Cotton T-shirt,Fashion,1599.0,989.14,38.14
+PROD0010,Running Shoes,Fashion,4299.0,2606.41,39.37
+PROD0011,Denim Jeans,Fashion,26499.0,17702.6,33.2
+PROD0012,Backpack,Fashion,7099.0,5167.83,27.2
+PROD0013,Casual Shirt,Fashion,24999.0,12478.77,50.08
+PROD0014,Dress,Fashion,8799.0,4833.34,45.07
+PROD0015,Jacket,Fashion,19099.0,13761.74,27.95
+PROD0016,Wallet,Fashion,3199.0,1772.23,44.6
+PROD0017,Mixer Grinder,Home & Kitchen,18399.0,11141.49,39.45
+PROD0018,Cookware Set,Home & Kitchen,11599.0,8827.26,23.9
+PROD0019,Bedsheet Set,Home & Kitchen,6099.0,3778.57,38.05
+PROD0020,Water Bottle,Home & Kitchen,10799.0,6187.69,42.7
+PROD0021,Storage Rack,Home & Kitchen,4399.0,2979.18,32.28
+PROD0022,Coffee Maker,Home & Kitchen,19199.0,14404.06,24.97
+PROD0023,Desk Lamp,Home & Kitchen,12299.0,7973.38,35.17
+PROD0024,Dinner Set,Home & Kitchen,24299.0,15140.73,37.69
+PROD0025,Face Cleanser,Beauty & Personal Care,8199.0,4649.46,43.29
+PROD0026,Hair Dryer,Beauty & Personal Care,24999.0,19150.52,23.39
+PROD0027,Skin Moisturizer,Beauty & Personal Care,17799.0,9166.93,48.5
+PROD0028,Electric Trimmer,Beauty & Personal Care,2599.0,1578.27,39.27
+PROD0029,Shampoo Set,Beauty & Personal Care,18999.0,10172.07,46.46
+PROD0030,Sunscreen,Beauty & Personal Care,14099.0,7496.68,46.83
+PROD0031,Perfume,Beauty & Personal Care,3999.0,3054.92,23.61
+PROD0032,Hair Brush,Beauty & Personal Care,9999.0,7595.9,24.03
+PROD0033,Yoga Mat,Sports & Outdoors,25199.0,13639.29,45.87
+PROD0034,Cricket Bat,Sports & Outdoors,11699.0,7734.69,33.89
+PROD0035,Fitness Bands,Sports & Outdoors,6999.0,4880.53,30.27
+PROD0036,Cycling Helmet,Sports & Outdoors,23499.0,14482.05,38.37
+PROD0037,Dumbbell Set,Sports & Outdoors,27999.0,13698.67,51.07
+PROD0038,Camping Lantern,Sports & Outdoors,4799.0,2710.53,43.52
+PROD0039,Football,Sports & Outdoors,7199.0,3845.89,46.58
+PROD0040,Gym Gloves,Sports & Outdoors,10699.0,6985.78,34.71

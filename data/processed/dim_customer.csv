@@ -1,0 +1,301 @@
+﻿customer_id,customer_name,email,customer_age,gender,postal_code,recency_days,frequency_orders,monetary_value_inr,recency_score,frequency_score,monetary_score,rfm_score,customer_segment,region_id
+CUST0079,Anika Jain,customer0079@example.com,31,Male,556433,193.0,3,9222.65,2,1,1,4,Hibernating,REG0008
+CUST0045,Kabir Verma,customer0045@example.com,22,Non-binary,696455,178.0,5,259743.65,2,3,5,10,Loyal Customers,REG0009
+CUST0265,Ananya Bose,customer0265@example.com,22,Non-binary,588643,118.0,4,68209.4,3,3,3,9,Potential Loyalists,REG0006
+CUST0100,Sai Kulkarni,customer0100@example.com,33,Female,224766,27.0,8,107581.1,5,5,4,14,Champions,REG0009
+CUST0295,Saanvi Sharma,customer0295@example.com,59,Non-binary,799376,213.0,2,52167.3,2,1,2,5,Hibernating,REG0011
+CUST0132,Ayaan Verma,customer0132@example.com,51,Non-binary,188960,137.0,5,44184.85,3,3,2,8,Potential Loyalists,REG0008
+CUST0215,Rahul Mehta,customer0215@example.com,33,Non-binary,198642,78.0,5,86185.3,4,4,4,12,Loyal Customers,REG0005
+CUST0057,Vihaan Sharma,customer0057@example.com,59,Female,178863,268.0,4,69053.5,1,2,3,6,At-Risk,REG0009
+CUST0011,Rahul Gupta,customer0011@example.com,38,Female,407528,185.0,7,69970.95,2,5,3,10,Loyal Customers,REG0009
+CUST0046,Rohan Rao,customer0046@example.com,58,Female,312078,109.0,7,102932.0,3,5,4,12,Loyal Customers,REG0001
+CUST0038,Rohan Reddy,customer0038@example.com,36,Non-binary,299273,81.0,7,229159.0,4,5,5,14,Champions,REG0010
+CUST0239,Karan Sharma,customer0239@example.com,22,Male,480025,248.0,4,60435.5,1,3,3,7,At-Risk,REG0010
+CUST0163,Kabir Das,customer0163@example.com,66,Female,222267,104.0,7,137360.3,3,5,5,13,Champions,REG0014
+CUST0181,Meera Patel,customer0181@example.com,33,Female,228136,76.0,7,75338.05,4,5,3,12,Loyal Customers,REG0012
+CUST0107,Sneha Jain,customer0107@example.com,66,Female,275436,117.0,7,111393.15,3,5,5,13,Champions,REG0009
+CUST0149,Krishna Roy,customer0149@example.com,50,Male,779545,94.0,3,111944.3,3,2,5,10,Loyal Customers,REG0011
+CUST0124,Sai Roy,customer0124@example.com,44,Female,133135,277.0,7,154966.2,1,5,5,11,Loyal Customers,REG0002
+CUST0226,Karan Kulkarni,customer0226@example.com,34,Male,873241,42.0,6,79304.7,5,4,3,12,Loyal Customers,REG0012
+CUST0213,Aarav Sharma,customer0213@example.com,60,Non-binary,295980,193.0,3,40266.35,2,2,2,6,At-Risk,REG0012
+CUST0254,Reyansh Mishra,customer0254@example.com,47,Non-binary,888642,395.0,3,46816.7,1,2,2,5,Hibernating,REG0004
+CUST0029,Aarav Mehta,customer0029@example.com,51,Non-binary,125747,101.0,4,83062.8,3,2,4,9,Potential Loyalists,REG0001
+CUST0002,Ishaan Gupta,customer0002@example.com,41,Female,197994,115.0,4,85326.7,3,2,4,9,Potential Loyalists,REG0011
+CUST0157,Priya Khan,customer0157@example.com,62,Non-binary,124957,138.0,7,124941.85,3,5,5,13,Champions,REG0009
+CUST0065,Ayaan Kapoor,customer0065@example.com,18,Female,202621,102.0,7,83714.1,3,5,4,12,Loyal Customers,REG0013
+CUST0189,Amit Jain,customer0189@example.com,52,Male,472361,7.0,6,85011.3,5,4,4,13,Champions,REG0014
+CUST0170,Aarav Roy,customer0170@example.com,66,Non-binary,800428,162.0,5,95333.0,2,3,4,9,Potential Loyalists,REG0003
+CUST0185,Diya Reddy,customer0185@example.com,31,Female,319482,16.0,9,139979.75,5,5,5,15,Champions,REG0011
+CUST0076,Krishna Nair,customer0076@example.com,19,Non-binary,374939,140.0,5,101853.25,2,3,4,9,Potential Loyalists,REG0007
+CUST0027,Rohan Verma,customer0027@example.com,55,Female,628592,208.0,5,51794.6,2,3,2,7,At-Risk,REG0007
+CUST0277,Kabir Sharma,customer0277@example.com,55,Male,678101,19.0,8,164720.95,5,5,5,15,Champions,REG0014
+CUST0139,Diya Malhotra,customer0139@example.com,53,Female,673625,117.0,2,45757.6,3,1,2,6,At-Risk,REG0005
+CUST0224,Anika Rao,customer0224@example.com,65,Female,205537,207.0,4,28731.6,2,3,1,6,At-Risk,REG0014
+CUST0286,Ishaan Kulkarni,customer0286@example.com,40,Non-binary,383420,210.0,4,35266.4,2,3,1,6,At-Risk,REG0014
+CUST0271,Anika Bose,customer0271@example.com,62,Non-binary,699375,114.0,12,183960.15,3,5,5,13,Champions,REG0010
+CUST0164,Priya Joshi,customer0164@example.com,46,Female,519732,2.0,7,61902.45,5,5,3,13,Champions,REG0011
+CUST0010,Neha Malhotra,customer0010@example.com,25,Non-binary,413294,14.0,5,91145.3,5,3,4,12,Loyal Customers,REG0007
+CUST0255,Krishna Jain,customer0255@example.com,42,Male,319746,19.0,4,71540.55,5,3,3,11,Loyal Customers,REG0008
+CUST0109,Ayaan Rao,customer0109@example.com,69,Non-binary,607156,221.0,5,79884.35,2,3,3,8,Potential Loyalists,REG0006
+CUST0134,Riya Kapoor,customer0134@example.com,24,Male,676655,85.0,6,65248.65,4,4,3,11,Loyal Customers,REG0011
+CUST0077,Sneha Bose,customer0077@example.com,33,Female,823398,100.0,7,165445.15,3,5,5,13,Champions,REG0003
+CUST0039,Nisha Das,customer0039@example.com,48,Male,170698,8.0,9,139331.25,5,5,5,15,Champions,REG0010
+CUST0267,Reyansh Rao,customer0267@example.com,20,Female,181867,533.0,1,15809.15,1,1,1,3,Hibernating,REG0003
+CUST0167,Meera Joshi,customer0167@example.com,46,Female,164893,4.0,5,116480.4,5,3,5,13,Champions,REG0013
+CUST0275,Ayaan Kulkarni,customer0275@example.com,24,Female,564954,174.0,6,63904.25,2,5,3,10,Loyal Customers,REG0010
+CUST0221,Aditya Mishra,customer0221@example.com,47,Non-binary,131551,90.0,8,141093.4,4,5,5,14,Champions,REG0011
+CUST0061,Kavya Das,customer0061@example.com,39,Male,435482,380.0,4,38141.4,1,2,1,4,Hibernating,REG0007
+CUST0248,Aditya Verma,customer0248@example.com,50,Female,683561,36.0,2,26978.15,5,1,1,7,At-Risk,REG0014
+CUST0130,Rohan Khan,customer0130@example.com,39,Non-binary,240145,40.0,7,210114.95,5,5,5,15,Champions,REG0012
+CUST0048,Pari Mehta,customer0048@example.com,19,Non-binary,473680,229.0,5,75613.7,2,3,3,8,Potential Loyalists,REG0003
+CUST0223,Pari Khan,customer0223@example.com,35,Male,217814,67.0,5,92234.45,4,4,4,12,Loyal Customers,REG0005
+CUST0158,Arjun Mehta,customer0158@example.com,52,Male,661533,58.0,7,175577.85,4,5,5,14,Champions,REG0013
+CUST0179,Neha Malhotra,customer0179@example.com,52,Non-binary,610234,14.0,7,89932.45,5,5,4,14,Champions,REG0006
+CUST0183,Neha Jain,customer0183@example.com,33,Non-binary,522208,173.0,5,150854.9,2,4,5,11,Loyal Customers,REG0003
+CUST0040,Aarav Gupta,customer0040@example.com,31,Male,202570,218.0,4,62384.9,2,2,3,7,At-Risk,REG0003
+CUST0171,Vivaan Gupta,customer0171@example.com,42,Non-binary,632367,77.0,8,94731.6,4,5,4,13,Champions,REG0014
+CUST0147,Arjun Das,customer0147@example.com,61,Non-binary,526431,44.0,3,44236.8,4,2,2,8,Potential Loyalists,REG0011
+CUST0101,Saanvi Das,customer0101@example.com,61,Female,188620,110.0,7,96557.0,3,5,4,12,Loyal Customers,REG0009
+CUST0257,Rahul Patel,customer0257@example.com,69,Female,653081,410.0,5,49524.8,1,4,2,7,At-Risk,REG0012
+CUST0259,Kavya Nair,customer0259@example.com,47,Male,535436,302.0,3,32891.0,1,2,1,4,Hibernating,REG0001
+CUST0081,Rohan Rao,customer0081@example.com,27,Male,595356,4.0,8,155598.4,5,5,5,15,Champions,REG0006
+CUST0035,Sai Mishra,customer0035@example.com,45,Male,173898,163.0,5,53070.55,2,3,2,7,At-Risk,REG0012
+CUST0024,Diya Iyer,customer0024@example.com,64,Non-binary,737982,145.0,8,138611.55,2,5,5,12,Loyal Customers,REG0013
+CUST0264,Vihaan Roy,customer0264@example.com,38,Non-binary,477493,56.0,7,98580.2,4,5,4,13,Champions,REG0012
+CUST0206,Aarav Reddy,customer0206@example.com,28,Non-binary,360912,98.0,6,114187.85,3,4,5,12,Loyal Customers,REG0013
+CUST0025,Vivaan Gupta,customer0025@example.com,56,Non-binary,604865,19.0,2,41001.95,5,1,2,8,Potential Loyalists,REG0003
+CUST0296,Meera Joshi,customer0296@example.com,55,Non-binary,419829,19.0,5,127566.8,5,4,5,14,Champions,REG0012
+CUST0148,Karan Kulkarni,customer0148@example.com,22,Female,227658,131.0,6,140745.95,3,4,5,12,Loyal Customers,REG0011
+CUST0121,Rahul Singh,customer0121@example.com,68,Non-binary,113911,64.0,4,81495.0,4,2,3,9,Potential Loyalists,REG0007
+CUST0069,Diya Mehta,customer0069@example.com,61,Non-binary,609462,287.0,4,118432.8,1,2,5,8,Potential Loyalists,REG0012
+CUST0122,Aadhya Bose,customer0122@example.com,69,Non-binary,138470,142.0,6,61868.85,2,4,3,9,Potential Loyalists,REG0014
+CUST0279,Sai Iyer,customer0279@example.com,67,Male,309883,143.0,4,113635.35,2,3,5,10,Loyal Customers,REG0011
+CUST0245,Meera Das,customer0245@example.com,33,Non-binary,807589,51.0,10,142104.9,4,5,5,14,Champions,REG0014
+CUST0272,Sai Mehta,customer0272@example.com,23,Male,234968,188.0,5,112230.45,2,4,5,11,Loyal Customers,REG0004
+CUST0014,Saanvi Singh,customer0014@example.com,59,Female,330683,41.0,6,183530.7,5,4,5,14,Champions,REG0005
+CUST0050,Priya Nair,customer0050@example.com,46,Non-binary,803418,170.0,5,39265.0,2,3,1,6,At-Risk,REG0007
+CUST0021,Arjun Khan,customer0021@example.com,31,Male,365672,28.0,5,53363.1,5,3,2,10,Loyal Customers,REG0002
+CUST0001,Karan Patel,customer0001@example.com,29,Male,384197,186.0,5,78431.95,2,3,3,8,Potential Loyalists,REG0006
+CUST0008,Ishaan Joshi,customer0008@example.com,54,Male,389019,83.0,5,61285.65,4,3,3,10,Loyal Customers,REG0001
+CUST0196,Rahul Verma,customer0196@example.com,58,Female,109753,14.0,3,69284.85,5,2,3,10,Loyal Customers,REG0002
+CUST0244,Aditya Roy,customer0244@example.com,57,Female,579308,69.0,8,109361.9,4,5,4,13,Champions,REG0004
+CUST0115,Sneha Roy,customer0115@example.com,51,Male,184975,89.0,7,86102.2,4,5,4,13,Champions,REG0001
+CUST0133,Vihaan Kapoor,customer0133@example.com,37,Non-binary,605881,175.0,6,57290.7,2,4,2,8,Potential Loyalists,REG0004
+CUST0220,Anika Sharma,customer0220@example.com,21,Non-binary,144766,200.0,2,73216.5,2,1,3,6,At-Risk,REG0012
+CUST0056,Neha Kulkarni,customer0056@example.com,40,Female,698192,121.0,5,111944.1,3,3,5,11,Loyal Customers,REG0012
+CUST0166,Rohan Sharma,customer0166@example.com,58,Male,663171,241.0,5,64854.45,1,3,3,7,At-Risk,REG0007
+CUST0088,Sneha Das,customer0088@example.com,34,Female,546450,177.0,5,93091.8,2,3,4,9,Potential Loyalists,REG0001
+CUST0290,Reyansh Joshi,customer0290@example.com,56,Male,803171,53.0,7,147037.05,4,5,5,14,Champions,REG0001
+CUST0099,Meera Reddy,customer0099@example.com,49,Non-binary,729236,19.0,4,33035.85,5,2,1,8,Potential Loyalists,REG0010
+CUST0168,Vivaan Kulkarni,customer0168@example.com,69,Male,323821,105.0,6,77384.05,3,4,3,10,Loyal Customers,REG0006
+CUST0232,Neha Kapoor,customer0232@example.com,41,Male,239847,91.0,4,59286.75,4,3,3,10,Loyal Customers,REG0012
+CUST0187,Sai Mehta,customer0187@example.com,28,Male,705114,6.0,4,51421.7,5,2,2,9,Potential Loyalists,REG0003
+CUST0198,Karan Das,customer0198@example.com,25,Female,518916,107.0,6,118748.25,3,4,5,12,Loyal Customers,REG0010
+CUST0184,Nisha Singh,customer0184@example.com,61,Non-binary,889467,109.0,7,123687.35,3,5,5,13,Champions,REG0001
+CUST0285,Aditya Gupta,customer0285@example.com,64,Female,366489,384.0,1,41816.6,1,1,2,4,Hibernating,REG0013
+CUST0146,Kabir Roy,customer0146@example.com,56,Female,630839,1.0,5,55679.75,5,3,2,10,Loyal Customers,REG0002
+CUST0087,Kavya Sharma,customer0087@example.com,55,Male,891989,58.0,5,87032.7,4,3,4,11,Loyal Customers,REG0006
+CUST0118,Kabir Iyer,customer0118@example.com,44,Male,693283,53.0,6,157644.4,4,4,5,13,Champions,REG0011
+CUST0031,Riya Kulkarni,customer0031@example.com,57,Female,674802,218.0,2,18748.3,2,1,1,4,Hibernating,REG0009
+CUST0231,Nisha Sharma,customer0231@example.com,39,Female,331167,207.0,5,87581.95,2,4,4,10,Loyal Customers,REG0001
+CUST0235,Rahul Khan,customer0235@example.com,66,Non-binary,834156,36.0,5,82933.7,5,4,4,13,Champions,REG0006
+CUST0064,Karan Rao,customer0064@example.com,35,Female,166447,14.0,5,57083.6,5,3,2,10,Loyal Customers,REG0001
+CUST0233,Amit Patel,customer0233@example.com,67,Female,365538,263.0,4,134481.45,1,3,5,9,Potential Loyalists,REG0007
+CUST0089,Kabir Reddy,customer0089@example.com,30,Male,798188,77.0,7,158072.0,4,5,5,14,Champions,REG0007
+CUST0127,Kabir Das,customer0127@example.com,55,Male,251985,319.0,3,16312.3,1,1,1,3,Hibernating,REG0014
+CUST0209,Reyansh Bose,customer0209@example.com,29,Male,344857,137.0,4,88462.75,3,3,4,10,Loyal Customers,REG0001
+CUST0154,Kabir Malhotra,customer0154@example.com,35,Male,647043,124.0,5,50150.0,3,3,2,8,Potential Loyalists,REG0012
+CUST0197,Myra Mishra,customer0197@example.com,57,Non-binary,139389,101.0,3,64666.55,3,2,3,8,Potential Loyalists,REG0005
+CUST0106,Karan Kapoor,customer0106@example.com,19,Male,622679,121.0,6,37389.2,3,4,1,8,Potential Loyalists,REG0006
+CUST0155,Sneha Das,customer0155@example.com,50,Non-binary,678342,176.0,5,40223.2,2,3,2,7,At-Risk,REG0009
+CUST0102,Priya Bose,customer0102@example.com,21,Female,192358,89.0,3,85275.7,4,1,4,9,Potential Loyalists,REG0003
+CUST0289,Neha Verma,customer0289@example.com,33,Male,379262,149.0,5,52265.45,2,4,2,8,Potential Loyalists,REG0012
+CUST0274,Krishna Jain,customer0274@example.com,49,Non-binary,191028,82.0,5,47438.35,4,4,2,10,Loyal Customers,REG0001
+CUST0262,Diya Mishra,customer0262@example.com,63,Female,799481,346.0,6,65327.95,1,4,3,8,Potential Loyalists,REG0006
+CUST0019,Kavya Reddy,customer0019@example.com,70,Non-binary,299199,28.0,8,221037.65,5,5,5,15,Champions,REG0014
+CUST0219,Aarav Rao,customer0219@example.com,28,Female,114453,,0,0.0,1,1,1,1,Hibernating,REG0006
+CUST0276,Rahul Mishra,customer0276@example.com,28,Female,186987,106.0,5,92774.45,3,4,4,11,Loyal Customers,REG0007
+CUST0243,Karan Kulkarni,customer0243@example.com,36,Female,684775,15.0,4,90662.9,5,3,4,12,Loyal Customers,REG0013
+CUST0186,Diya Malhotra,customer0186@example.com,53,Female,659347,21.0,5,89208.3,5,4,4,13,Champions,REG0005
+CUST0283,Saanvi Singh,customer0283@example.com,31,Male,714720,235.0,6,147385.7,1,5,5,11,Loyal Customers,REG0007
+CUST0078,Riya Mishra,customer0078@example.com,20,Female,315995,424.0,4,111094.0,1,2,4,7,At-Risk,REG0007
+CUST0072,Sai Mehta,customer0072@example.com,41,Male,450721,131.0,6,110021.25,3,4,4,11,Loyal Customers,REG0009
+CUST0123,Myra Roy,customer0123@example.com,61,Female,199485,52.0,4,55421.45,4,2,2,8,Potential Loyalists,REG0003
+CUST0212,Priya Verma,customer0212@example.com,61,Non-binary,504787,50.0,7,66512.5,4,5,3,12,Loyal Customers,REG0006
+CUST0204,Krishna Das,customer0204@example.com,40,Female,431586,135.0,5,58764.15,3,4,3,10,Loyal Customers,REG0004
+CUST0103,Pari Joshi,customer0103@example.com,52,Female,811578,392.0,3,34501.3,1,1,1,3,Hibernating,REG0009
+CUST0071,Nisha Roy,customer0071@example.com,36,Female,725426,51.0,2,19007.65,4,1,1,6,At-Risk,REG0006
+CUST0075,Sneha Singh,customer0075@example.com,64,Non-binary,897850,178.0,8,110184.0,2,5,4,11,Loyal Customers,REG0005
+CUST0143,Nisha Joshi,customer0143@example.com,46,Non-binary,304893,46.0,5,116852.3,4,3,5,12,Loyal Customers,REG0002
+CUST0237,Kabir Mishra,customer0237@example.com,22,Female,234681,201.0,6,118995.35,2,4,5,11,Loyal Customers,REG0006
+CUST0141,Meera Patel,customer0141@example.com,61,Female,439442,467.0,2,23868.3,1,1,1,3,Hibernating,REG0008
+CUST0150,Ira Gupta,customer0150@example.com,20,Female,567630,309.0,5,54290.4,1,3,2,6,At-Risk,REG0010
+CUST0053,Diya Mehta,customer0053@example.com,44,Non-binary,836439,90.0,4,77306.45,4,2,3,9,Potential Loyalists,REG0009
+CUST0269,Rahul Nair,customer0269@example.com,33,Non-binary,764855,144.0,5,95472.7,2,4,4,10,Loyal Customers,REG0007
+CUST0036,Ananya Bose,customer0036@example.com,18,Male,606101,245.0,7,106978.95,1,5,4,10,Loyal Customers,REG0010
+CUST0060,Ishaan Roy,customer0060@example.com,32,Non-binary,433068,231.0,6,79782.4,1,4,3,8,Potential Loyalists,REG0005
+CUST0160,Rahul Patel,customer0160@example.com,31,Non-binary,357664,2.0,3,120643.65,5,2,5,12,Loyal Customers,REG0006
+CUST0041,Ananya Iyer,customer0041@example.com,60,Male,154156,108.0,5,78554.2,3,3,3,9,Potential Loyalists,REG0002
+CUST0013,Karan Verma,customer0013@example.com,54,Female,610985,135.0,6,49052.9,3,4,2,9,Potential Loyalists,REG0005
+CUST0246,Vihaan Verma,customer0246@example.com,64,Non-binary,660441,369.0,6,92653.4,1,4,4,9,Potential Loyalists,REG0014
+CUST0049,Aditya Jain,customer0049@example.com,29,Non-binary,293689,303.0,2,78835.2,1,1,3,5,Hibernating,REG0011
+CUST0218,Aditya Bose,customer0218@example.com,40,Female,133604,191.0,5,41628.65,2,4,2,8,Potential Loyalists,REG0001
+CUST0082,Ayaan Nair,customer0082@example.com,24,Female,450427,520.0,1,15769.05,1,1,1,3,Hibernating,REG0003
+CUST0281,Ira Mishra,customer0281@example.com,45,Non-binary,899175,30.0,8,149330.25,5,5,5,15,Champions,REG0002
+CUST0225,Karan Malhotra,customer0225@example.com,52,Non-binary,461594,132.0,5,58272.45,3,4,3,10,Loyal Customers,REG0014
+CUST0173,Ira Das,customer0173@example.com,20,Male,218404,223.0,9,107894.35,2,5,4,11,Loyal Customers,REG0005
+CUST0126,Arjun Sharma,customer0126@example.com,60,Male,294407,183.0,4,48425.85,2,2,2,6,At-Risk,REG0005
+CUST0137,Ishaan Gupta,customer0137@example.com,65,Non-binary,744980,167.0,3,94097.7,2,2,4,8,Potential Loyalists,REG0002
+CUST0200,Ira Khan,customer0200@example.com,40,Non-binary,101651,81.0,4,34511.4,4,3,1,8,Potential Loyalists,REG0010
+CUST0251,Riya Iyer,customer0251@example.com,39,Male,578453,179.0,3,26355.2,2,2,1,5,Hibernating,REG0001
+CUST0229,Rohan Mishra,customer0229@example.com,63,Non-binary,760682,60.0,6,111470.75,4,4,5,13,Champions,REG0009
+CUST0203,Sai Sharma,customer0203@example.com,21,Non-binary,654612,257.0,2,39012.45,1,1,1,3,Hibernating,REG0013
+CUST0111,Priya Reddy,customer0111@example.com,41,Female,714268,163.0,5,163492.05,2,3,5,10,Loyal Customers,REG0014
+CUST0142,Rohan Mehta,customer0142@example.com,42,Female,260522,293.0,5,135053.1,1,3,5,9,Potential Loyalists,REG0003
+CUST0090,Myra Nair,customer0090@example.com,53,Female,337122,11.0,3,53275.7,5,1,2,8,Potential Loyalists,REG0010
+CUST0135,Ira Nair,customer0135@example.com,33,Non-binary,796478,139.0,7,100860.05,2,5,4,11,Loyal Customers,REG0002
+CUST0084,Priya Bose,customer0084@example.com,68,Male,791061,17.0,1,1439.1,5,1,1,7,At-Risk,REG0013
+CUST0250,Myra Jain,customer0250@example.com,56,Female,812584,328.0,6,78072.2,1,4,3,8,Potential Loyalists,REG0008
+CUST0052,Sai Kapoor,customer0052@example.com,28,Non-binary,355147,10.0,10,103954.9,5,5,4,14,Champions,REG0010
+CUST0180,Krishna Rao,customer0180@example.com,39,Female,706740,230.0,3,49365.7,2,2,2,6,At-Risk,REG0008
+CUST0199,Kavya Das,customer0199@example.com,36,Male,550886,109.0,4,33956.6,3,3,1,7,At-Risk,REG0002
+CUST0247,Ira Rao,customer0247@example.com,35,Female,579766,41.0,3,49532.35,5,2,2,9,Potential Loyalists,REG0010
+CUST0169,Diya Patel,customer0169@example.com,34,Male,793106,108.0,5,67175.0,3,3,3,9,Potential Loyalists,REG0006
+CUST0210,Diya Roy,customer0210@example.com,65,Non-binary,189104,14.0,3,18955.45,5,2,1,8,Potential Loyalists,REG0010
+CUST0114,Aditya Singh,customer0114@example.com,66,Male,375753,99.0,7,117940.95,3,5,5,13,Champions,REG0002
+CUST0178,Karan Khan,customer0178@example.com,47,Non-binary,446442,93.0,7,174372.25,3,5,5,13,Champions,REG0011
+CUST0080,Aarav Gupta,customer0080@example.com,50,Non-binary,199393,30.0,4,61654.4,5,2,3,10,Loyal Customers,REG0007
+CUST0026,Vivaan Patel,customer0026@example.com,40,Female,588117,105.0,7,105406.25,3,5,4,12,Loyal Customers,REG0005
+CUST0156,Sai Malhotra,customer0156@example.com,54,Male,132039,238.0,4,109334.65,1,2,4,7,At-Risk,REG0004
+CUST0201,Arjun Jain,customer0201@example.com,59,Male,625226,72.0,2,22978.35,4,1,1,6,At-Risk,REG0010
+CUST0145,Sneha Iyer,customer0145@example.com,45,Non-binary,214804,113.0,4,84115.25,3,2,4,9,Potential Loyalists,REG0012
+CUST0058,Aadhya Verma,customer0058@example.com,54,Female,296572,255.0,4,79845.45,1,2,3,6,At-Risk,REG0005
+CUST0119,Vivaan Jain,customer0119@example.com,41,Non-binary,163762,421.0,5,98692.25,1,3,4,8,Potential Loyalists,REG0014
+CUST0037,Meera Singh,customer0037@example.com,24,Male,582414,142.0,4,51925.85,2,2,2,6,At-Risk,REG0010
+CUST0068,Ishaan Mehta,customer0068@example.com,41,Female,839270,102.0,9,149306.6,3,5,5,13,Champions,REG0006
+CUST0188,Vihaan Mehta,customer0188@example.com,38,Female,798440,155.0,3,25882.25,2,2,1,5,Hibernating,REG0004
+CUST0284,Rahul Iyer,customer0284@example.com,18,Non-binary,207920,32.0,8,127321.05,5,5,5,15,Champions,REG0006
+CUST0066,Ira Kulkarni,customer0066@example.com,39,Male,494789,39.0,4,48453.55,5,2,2,9,Potential Loyalists,REG0007
+CUST0018,Vivaan Roy,customer0018@example.com,28,Non-binary,445238,109.0,4,44051.45,3,2,2,7,At-Risk,REG0007
+CUST0182,Sneha Rao,customer0182@example.com,42,Male,285740,127.0,6,153189.2,3,4,5,12,Loyal Customers,REG0008
+CUST0086,Arjun Iyer,customer0086@example.com,28,Male,195766,90.0,3,48830.4,4,1,2,7,At-Risk,REG0013
+CUST0228,Amit Mishra,customer0228@example.com,57,Female,687902,233.0,5,95857.25,1,4,4,9,Potential Loyalists,REG0002
+CUST0055,Meera Rao,customer0055@example.com,50,Female,664745,177.0,7,231087.2,2,5,5,12,Loyal Customers,REG0001
+CUST0131,Aditya Malhotra,customer0131@example.com,41,Male,580791,92.0,6,50109.85,3,4,2,9,Potential Loyalists,REG0002
+CUST0059,Sneha Sharma,customer0059@example.com,48,Male,619935,81.0,5,61668.4,4,3,3,10,Loyal Customers,REG0002
+CUST0016,Saanvi Rao,customer0016@example.com,56,Female,619221,83.0,5,106143.3,4,3,4,11,Loyal Customers,REG0009
+CUST0128,Aadhya Reddy,customer0128@example.com,31,Female,352943,187.0,6,40423.65,2,4,2,8,Potential Loyalists,REG0014
+CUST0280,Diya Rao,customer0280@example.com,51,Female,603435,49.0,6,154054.05,4,5,5,14,Champions,REG0006
+CUST0028,Ishaan Kapoor,customer0028@example.com,41,Male,661353,215.0,6,101663.7,2,4,4,10,Loyal Customers,REG0008
+CUST0110,Sneha Kulkarni,customer0110@example.com,46,Male,787854,32.0,3,21347.55,5,1,1,7,At-Risk,REG0010
+CUST0063,Ira Bose,customer0063@example.com,58,Male,399438,138.0,5,96168.05,3,3,4,10,Loyal Customers,REG0007
+CUST0091,Vihaan Roy,customer0091@example.com,55,Female,578115,,0,0.0,1,1,1,1,Hibernating,REG0011
+CUST0268,Riya Malhotra,customer0268@example.com,56,Non-binary,579666,28.0,3,65655.3,5,2,3,10,Loyal Customers,REG0001
+CUST0172,Vihaan Khan,customer0172@example.com,40,Male,302879,237.0,4,96229.7,1,2,4,7,At-Risk,REG0001
+CUST0007,Vivaan Jain,customer0007@example.com,54,Male,274641,101.0,3,50751.6,3,1,2,6,At-Risk,REG0006
+CUST0095,Vivaan Roy,customer0095@example.com,57,Female,564676,154.0,4,94518.85,2,2,4,8,Potential Loyalists,REG0009
+CUST0067,Priya Roy,customer0067@example.com,51,Female,403767,18.0,3,45027.3,5,1,2,8,Potential Loyalists,REG0008
+CUST0120,Aarav Verma,customer0120@example.com,29,Female,257186,37.0,3,19166.85,5,1,1,7,At-Risk,REG0009
+CUST0278,Rahul Verma,customer0278@example.com,67,Non-binary,544069,188.0,6,157242.1,2,5,5,12,Loyal Customers,REG0004
+CUST0236,Reyansh Joshi,customer0236@example.com,41,Non-binary,462245,254.0,7,181184.4,1,5,5,11,Loyal Customers,REG0010
+CUST0012,Kavya Joshi,customer0012@example.com,56,Male,740080,13.0,6,79138.0,5,4,3,12,Loyal Customers,REG0001
+CUST0195,Saanvi Jain,customer0195@example.com,49,Male,678881,131.0,7,88611.25,3,5,4,12,Loyal Customers,REG0006
+CUST0098,Meera Mehta,customer0098@example.com,63,Male,279203,128.0,6,107277.65,3,4,4,11,Loyal Customers,REG0010
+CUST0097,Aarav Mishra,customer0097@example.com,69,Female,400793,321.0,3,53154.6,1,1,2,4,Hibernating,REG0013
+CUST0159,Arjun Singh,customer0159@example.com,58,Male,665963,137.0,5,71460.45,3,3,3,9,Potential Loyalists,REG0009
+CUST0234,Rahul Nair,customer0234@example.com,45,Non-binary,265458,308.0,2,32397.75,1,1,1,3,Hibernating,REG0005
+CUST0117,Vihaan Nair,customer0117@example.com,26,Female,722957,104.0,4,42534.65,3,2,2,7,At-Risk,REG0011
+CUST0261,Rohan Joshi,customer0261@example.com,51,Female,696813,137.0,5,119368.75,3,4,5,12,Loyal Customers,REG0013
+CUST0287,Riya Iyer,customer0287@example.com,29,Female,547278,217.0,6,148975.7,2,5,5,12,Loyal Customers,REG0007
+CUST0293,Anika Rao,customer0293@example.com,68,Non-binary,640037,332.0,3,65065.05,1,2,3,6,At-Risk,REG0013
+CUST0092,Myra Bose,customer0092@example.com,27,Female,261190,37.0,5,81934.9,5,3,3,11,Loyal Customers,REG0009
+CUST0017,Nisha Joshi,customer0017@example.com,31,Female,275873,100.0,5,39344.3,3,3,1,7,At-Risk,REG0011
+CUST0165,Saanvi Sharma,customer0165@example.com,35,Female,533414,4.0,5,65544.7,5,3,3,11,Loyal Customers,REG0011
+CUST0177,Myra Verma,customer0177@example.com,55,Female,654462,61.0,5,50810.55,4,3,2,9,Potential Loyalists,REG0014
+CUST0051,Vihaan Rao,customer0051@example.com,52,Male,194355,43.0,5,45593.9,4,3,2,9,Potential Loyalists,REG0002
+CUST0162,Diya Nair,customer0162@example.com,35,Non-binary,182676,143.0,4,31971.65,2,2,1,5,Hibernating,REG0007
+CUST0138,Reyansh Nair,customer0138@example.com,23,Non-binary,228734,49.0,5,60474.25,4,3,3,10,Loyal Customers,REG0009
+CUST0073,Ayaan Jain,customer0073@example.com,29,Female,805185,110.0,6,61314.8,3,4,3,10,Loyal Customers,REG0003
+CUST0083,Reyansh Mehta,customer0083@example.com,28,Female,476772,96.0,6,81979.85,3,4,3,10,Loyal Customers,REG0009
+CUST0144,Pari Sharma,customer0144@example.com,20,Non-binary,321884,1.0,5,67855.7,5,3,3,11,Loyal Customers,REG0009
+CUST0270,Ayaan Kapoor,customer0270@example.com,39,Female,619416,18.0,3,99673.4,5,2,4,11,Loyal Customers,REG0010
+CUST0222,Krishna Reddy,customer0222@example.com,46,Non-binary,470741,15.0,4,36375.65,5,3,1,9,Potential Loyalists,REG0010
+CUST0263,Sneha Kulkarni,customer0263@example.com,36,Non-binary,701610,97.0,5,93890.05,3,4,4,11,Loyal Customers,REG0001
+CUST0153,Ananya Sharma,customer0153@example.com,58,Female,870157,52.0,2,65277.45,4,1,3,8,Potential Loyalists,REG0006
+CUST0070,Kabir Malhotra,customer0070@example.com,64,Female,799299,43.0,6,59188.1,5,4,3,12,Loyal Customers,REG0013
+CUST0044,Ananya Malhotra,customer0044@example.com,41,Non-binary,620679,10.0,7,194523.5,5,5,5,15,Champions,REG0001
+CUST0282,Saanvi Iyer,customer0282@example.com,38,Non-binary,856339,49.0,7,158351.25,4,5,5,14,Champions,REG0009
+CUST0113,Ishaan Iyer,customer0113@example.com,50,Non-binary,469387,49.0,6,109023.85,4,4,4,12,Loyal Customers,REG0009
+CUST0266,Neha Das,customer0266@example.com,25,Non-binary,717935,43.0,8,108910.15,5,5,4,14,Champions,REG0002
+CUST0256,Rohan Gupta,customer0256@example.com,63,Female,499105,208.0,4,39619.95,2,3,1,6,At-Risk,REG0001
+CUST0151,Sai Malhotra,customer0151@example.com,60,Male,453051,160.0,7,150625.1,2,5,5,12,Loyal Customers,REG0004
+CUST0258,Kabir Singh,customer0258@example.com,69,Male,165301,228.0,3,74377.2,2,2,3,7,At-Risk,REG0002
+CUST0208,Rahul Verma,customer0208@example.com,40,Male,534978,16.0,4,47540.95,5,3,2,10,Loyal Customers,REG0006
+CUST0062,Riya Reddy,customer0062@example.com,43,Male,430135,19.0,4,50034.85,5,2,2,9,Potential Loyalists,REG0008
+CUST0043,Kavya Khan,customer0043@example.com,66,Non-binary,216993,57.0,2,52077.3,4,1,2,7,At-Risk,REG0009
+CUST0291,Ishaan Gupta,customer0291@example.com,55,Male,413487,385.0,2,26613.15,1,1,1,3,Hibernating,REG0012
+CUST0205,Krishna Bose,customer0205@example.com,29,Female,583845,67.0,2,72596.7,4,1,3,8,Potential Loyalists,REG0014
+CUST0030,Amit Patel,customer0030@example.com,38,Female,608084,132.0,5,43450.65,3,3,2,8,Potential Loyalists,REG0007
+CUST0108,Priya Kulkarni,customer0108@example.com,19,Female,252770,46.0,4,38235.4,4,2,1,7,At-Risk,REG0006
+CUST0193,Vihaan Patel,customer0193@example.com,22,Male,601417,262.0,5,49784.2,1,4,2,7,At-Risk,REG0002
+CUST0104,Rohan Iyer,customer0104@example.com,26,Non-binary,164920,91.0,2,12398.25,4,1,1,6,At-Risk,REG0013
+CUST0273,Ananya Mishra,customer0273@example.com,33,Male,188606,249.0,5,109929.6,1,4,4,9,Potential Loyalists,REG0011
+CUST0116,Priya Reddy,customer0116@example.com,27,Female,894866,46.0,4,56385.8,4,2,2,8,Potential Loyalists,REG0011
+CUST0032,Neha Joshi,customer0032@example.com,50,Non-binary,106218,178.0,7,81132.5,2,5,3,10,Loyal Customers,REG0009
+CUST0241,Sneha Singh,customer0241@example.com,34,Male,211922,74.0,7,84159.25,4,5,4,13,Champions,REG0007
+CUST0004,Rohan Patel,customer0004@example.com,45,Male,283417,107.0,4,66774.5,3,2,3,8,Potential Loyalists,REG0003
+CUST0112,Meera Gupta,customer0112@example.com,33,Female,272669,69.0,3,23247.25,4,1,1,6,At-Risk,REG0001
+CUST0238,Neha Joshi,customer0238@example.com,36,Male,185333,62.0,5,77863.6,4,4,3,11,Loyal Customers,REG0001
+CUST0161,Aditya Bose,customer0161@example.com,58,Non-binary,859424,133.0,4,112314.85,3,2,5,10,Loyal Customers,REG0006
+CUST0176,Vivaan Mishra,customer0176@example.com,50,Male,805016,135.0,4,44836.85,3,2,2,7,At-Risk,REG0004
+CUST0288,Rahul Malhotra,customer0288@example.com,20,Female,400750,125.0,4,43156.75,3,3,2,8,Potential Loyalists,REG0009
+CUST0202,Arjun Roy,customer0202@example.com,31,Female,174290,366.0,3,121555.1,1,2,5,8,Potential Loyalists,REG0012
+CUST0194,Pari Reddy,customer0194@example.com,65,Non-binary,561818,183.0,4,82194.7,2,2,4,8,Potential Loyalists,REG0010
+CUST0211,Meera Rao,customer0211@example.com,45,Male,120417,252.0,1,24309.15,1,1,1,3,Hibernating,REG0010
+CUST0033,Arjun Verma,customer0033@example.com,49,Male,641286,7.0,6,111027.65,5,4,4,13,Champions,REG0005
+CUST0074,Riya Kapoor,customer0074@example.com,61,Male,300436,402.0,2,77815.1,1,1,3,5,Hibernating,REG0001
+CUST0174,Anika Singh,customer0174@example.com,59,Male,819941,308.0,6,95634.5,1,4,4,9,Potential Loyalists,REG0010
+CUST0260,Nisha Reddy,customer0260@example.com,26,Male,891777,57.0,3,38502.25,4,2,1,7,At-Risk,REG0012
+CUST0240,Ira Roy,customer0240@example.com,61,Non-binary,855256,165.0,4,43871.1,2,3,2,7,At-Risk,REG0011
+CUST0192,Krishna Iyer,customer0192@example.com,62,Non-binary,407850,18.0,5,48459.45,5,4,2,11,Loyal Customers,REG0004
+CUST0207,Aarav Das,customer0207@example.com,28,Female,415978,22.0,5,47005.5,5,4,2,11,Loyal Customers,REG0004
+CUST0292,Nisha Joshi,customer0292@example.com,62,Male,253581,79.0,4,42595.35,4,3,2,9,Potential Loyalists,REG0007
+CUST0175,Ishaan Sharma,customer0175@example.com,45,Non-binary,736100,45.0,3,19507.25,4,2,1,7,At-Risk,REG0002
+CUST0294,Meera Malhotra,customer0294@example.com,69,Male,823143,120.0,6,103771.95,3,5,4,12,Loyal Customers,REG0004
+CUST0249,Meera Mehta,customer0249@example.com,67,Non-binary,221130,424.0,3,34755.4,1,2,1,4,Hibernating,REG0011
+CUST0214,Sneha Bose,customer0214@example.com,24,Non-binary,804312,113.0,5,72312.4,3,4,3,10,Loyal Customers,REG0010
+CUST0136,Sai Sharma,customer0136@example.com,36,Non-binary,662609,342.0,3,70550.45,1,1,3,5,Hibernating,REG0003
+CUST0230,Ananya Malhotra,customer0230@example.com,52,Non-binary,405461,141.0,6,70997.7,2,4,3,9,Potential Loyalists,REG0012
+CUST0227,Kabir Verma,customer0227@example.com,37,Male,216719,69.0,3,39227.35,4,2,1,7,At-Risk,REG0011
+CUST0297,Arjun Rao,customer0297@example.com,44,Female,621286,83.0,2,26558.4,4,1,1,6,At-Risk,REG0008
+CUST0022,Meera Roy,customer0022@example.com,43,Non-binary,628255,74.0,3,58576.65,4,1,3,8,Potential Loyalists,REG0002
+CUST0300,Vihaan Iyer,customer0300@example.com,35,Non-binary,396227,147.0,4,17096.4,2,3,1,6,At-Risk,REG0010
+CUST0125,Riya Mishra,customer0125@example.com,54,Female,231701,71.0,6,93599.85,4,4,4,12,Loyal Customers,REG0004
+CUST0094,Sneha Khan,customer0094@example.com,21,Female,406879,131.0,2,50897.25,3,1,2,6,At-Risk,REG0005
+CUST0140,Amit Sharma,customer0140@example.com,53,Non-binary,727584,30.0,4,40860.9,5,2,2,9,Potential Loyalists,REG0001
+CUST0191,Ananya Joshi,customer0191@example.com,53,Non-binary,484843,518.0,1,3299.25,1,1,1,3,Hibernating,REG0002
+CUST0216,Ishaan Jain,customer0216@example.com,24,Non-binary,596750,69.0,7,66959.4,4,5,3,12,Loyal Customers,REG0005
+CUST0054,Kavya Kapoor,customer0054@example.com,49,Male,736799,308.0,1,8999.1,1,1,1,3,Hibernating,REG0002
+CUST0105,Nisha Bose,customer0105@example.com,60,Non-binary,759814,126.0,3,49151.45,3,1,2,6,At-Risk,REG0009
+CUST0020,Reyansh Kulkarni,customer0020@example.com,29,Female,707429,399.0,1,5184.15,1,1,1,3,Hibernating,REG0005
+CUST0252,Sai Jain,customer0252@example.com,65,Male,323682,,0,0.0,1,1,1,1,Hibernating,REG0002
+CUST0242,Rohan Mishra,customer0242@example.com,59,Non-binary,833988,258.0,1,19999.2,1,1,1,3,Hibernating,REG0006
+CUST0042,Aarav Kulkarni,customer0042@example.com,48,Non-binary,630781,43.0,3,44062.25,4,1,2,7,At-Risk,REG0011
+CUST0015,Riya Rao,customer0015@example.com,69,Female,334342,523.0,2,32683.05,1,1,1,3,Hibernating,REG0010
+CUST0005,Ira Das,customer0005@example.com,46,Non-binary,237750,198.0,3,21277.4,2,1,1,4,Hibernating,REG0011
+CUST0152,Nisha Singh,customer0152@example.com,49,Female,212707,456.0,2,30897.0,1,1,1,3,Hibernating,REG0003
+CUST0047,Aadhya Singh,customer0047@example.com,33,Male,262335,251.0,3,37512.5,1,1,1,3,Hibernating,REG0013
+CUST0298,Riya Mishra,customer0298@example.com,70,Non-binary,263544,293.0,2,46556.8,1,1,2,4,Hibernating,REG0013
+CUST0009,Neha Khan,customer0009@example.com,44,Female,226430,14.0,2,12798.3,5,1,1,7,At-Risk,REG0014
+CUST0034,Ishaan Gupta,customer0034@example.com,36,Non-binary,678379,75.0,4,58804.9,4,2,3,9,Potential Loyalists,REG0009
+CUST0253,Amit Patel,customer0253@example.com,49,Female,440156,161.0,3,28937.1,2,2,1,5,Hibernating,REG0012
+CUST0093,Vivaan Patel,customer0093@example.com,65,Non-binary,382689,435.0,1,7479.15,1,1,1,3,Hibernating,REG0013
+CUST0023,Karan Malhotra,customer0023@example.com,38,Female,898939,30.0,2,37472.25,5,1,1,7,At-Risk,REG0010
+CUST0085,Ishaan Rao,customer0085@example.com,44,Male,821403,490.0,1,39998.4,1,1,2,4,Hibernating,REG0003
+CUST0129,Sneha Mehta,customer0129@example.com,27,Non-binary,585399,58.0,2,17467.05,4,1,1,6,At-Risk,REG0003
+CUST0217,Diya Mishra,customer0217@example.com,62,Male,368669,19.0,3,45236.05,5,2,2,9,Potential Loyalists,REG0003
+CUST0003,Kabir Roy,customer0003@example.com,46,Non-binary,877012,311.0,4,143168.65,1,2,5,8,Potential Loyalists,REG0008
+CUST0299,Neha Rao,customer0299@example.com,50,Non-binary,763598,556.0,2,21206.95,1,1,1,3,Hibernating,REG0008
+CUST0006,Kabir Rao,customer0006@example.com,43,Non-binary,583972,602.0,1,12689.1,1,1,1,3,Hibernating,REG0006
+CUST0190,Aarav Gupta,customer0190@example.com,29,Female,386017,482.0,1,11984.15,1,1,1,3,Hibernating,REG0005
+CUST0096,Ira Malhotra,customer0096@example.com,26,Female,674780,1.0,1,11997.0,5,1,1,7,At-Risk,REG0007

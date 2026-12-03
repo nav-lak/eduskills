@@ -1,0 +1,60 @@
+Total Revenue = SUM ( fact_orders[net_revenue_inr] )
+
+Gross Revenue = SUM ( fact_orders[gross_revenue_inr] )
+
+Net Profit = SUM ( fact_orders[net_profit_inr] )
+
+Net Profit Margin % = DIVIDE ( [Net Profit], [Total Revenue], 0 )
+
+Order Count =
+CALCULATE (
+    DISTINCTCOUNT ( fact_orders[order_id] ),
+    fact_orders[order_status] = "Delivered"
+)
+
+Average Order Value = DIVIDE ( [Total Revenue], [Order Count], 0 )
+
+Delivered Customers =
+CALCULATE (
+    DISTINCTCOUNT ( fact_orders[customer_id] ),
+    fact_orders[order_status] = "Delivered"
+)
+
+Revenue YTD = TOTALYTD ( [Total Revenue], dim_date[date] )
+
+Revenue Previous Year =
+CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+YoY Sales Growth % =
+DIVIDE ( [Total Revenue] - [Revenue Previous Year], [Revenue Previous Year], 0 )
+
+Rolling 3-Month Revenue =
+CALCULATE (
+    [Total Revenue],
+    DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -3, MONTH )
+)
+
+Customer Count = DISTINCTCOUNT ( dim_customer[customer_id] )
+
+At-Risk Customers =
+CALCULATE (
+    DISTINCTCOUNT ( dim_customer[customer_id] ),
+    dim_customer[customer_segment] = "At-Risk"
+)
+
+Champion Revenue =
+CALCULATE (
+    [Total Revenue],
+    dim_customer[customer_segment] = "Champions"
+)
+
+Customer Retention Rate % =
+VAR RepeatCustomers =
+    COUNTROWS (
+        FILTER (
+            VALUES ( fact_orders[customer_id] ),
+            CALCULATE ( DISTINCTCOUNT ( fact_orders[order_id] ) ) > 1
+        )
+    )
+RETURN
+    DIVIDE ( RepeatCustomers, [Delivered Customers], 0 )

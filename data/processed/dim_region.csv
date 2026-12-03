@@ -1,0 +1,15 @@
+﻿region_id,city,state,region
+REG0001,Bhopal,Madhya Pradesh,Central
+REG0002,Indore,Madhya Pradesh,Central
+REG0003,Bhubaneswar,Odisha,East
+REG0004,Kolkata,West Bengal,East
+REG0005,Delhi,Delhi,North
+REG0006,Jaipur,Rajasthan,North
+REG0007,Lucknow,Uttar Pradesh,North
+REG0008,Bengaluru,Karnataka,South
+REG0009,Kochi,Kerala,South
+REG0010,Chennai,Tamil Nadu,South
+REG0011,Hyderabad,Telangana,South
+REG0012,Ahmedabad,Gujarat,West
+REG0013,Mumbai,Maharashtra,West
+REG0014,Pune,Maharashtra,West
